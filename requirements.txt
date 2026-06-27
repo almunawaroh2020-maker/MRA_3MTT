@@ -1,0 +1,11 @@
+io
+ipywidgets
+pandas
+numpy
+matplotlib
+seaborn
+statsmodels.api
+statsmodels.formula.api
+scipy
+shapiro
+het_breuschpagan
